@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MahsaShop — Everything Is $1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">&#9776;</button>
+    <div class="logo">MAHSA<span>SHOP</span></div>
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+  </header>
+
+  <!-- Sidebar drawer -->
+  <nav id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <span>Categories</span>
+      <button id="closeSidebar" class="close-btn" aria-label="Close menu">&times;</button>
+    </div>
+    <ul>
+      <li><a href="fighters.html">Fighter</a></li>
+      <li><a href="cars.html">Cars</a></li>
+      <li><a href="tanks.html">Tanks</a></li>
+      <li><a href="airplanes.html">Airplane</a></li>
+      <li><a href="robots.html">Robots</a></li>
+    </ul>
+  </nav>
+  <div id="overlay" class="overlay"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <span class="clearance-stamp">Clearance Sale</span>
+    <h1>Everything Must Go — <span>$1</span> Each</h1>
+    <p>Fighters, cars, tanks, airplanes and robots. Seriously. One dollar. No, we won't explain how.</p>
+  </section>
+
+  <main>
+    <!-- Search results (hidden until user types) -->
+    <section id="searchResultsSection" class="hidden">
+      <h2 class="section-title">Search Results</h2>
+      <div id="searchResultsGrid" class="grid"></div>
+    </section>
+
+    <!-- Featured products -->
+    <section id="featuredSection">
+      <h2 class="section-title">Featured Products</h2>
+      <div id="featuredGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 MahsaShop — Demo store only. The tanks will not actually ship.
+  </footer>
+
+  <!-- Buy gag overlay -->
+  <div id="buyOverlay" class="buy-overlay">
+    <div class="buy-content">
+      <span class="big-emoji">&#128514;</span>
+      <p id="buyCaption" class="buy-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
